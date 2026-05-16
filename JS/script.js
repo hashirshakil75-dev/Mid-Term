@@ -1,0 +1,1 @@
+alert("Your session is about to expire!");
